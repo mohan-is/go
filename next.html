@@ -1,0 +1,592 @@
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
+    integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js"
+    integrity="sha384-w1Q4orYjBQndcko6MimVbzY0tgp4pWB4lZ7lr30WKz0vr/aWKhXdBNmNb5D92v7s"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+    integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+    crossorigin="anonymous"></script>
+  <style>
+    .nav-link {
+      color: #fafafa;
+    }
+
+    .nav-item {
+      width: 100px;
+      text-align: center;
+    }
+    .navbar-nav{
+  background-color: #000;
+  
+ }
+
+    .dropdown-menu li {
+      text-align: left;
+      margin: 5px;
+    }
+
+    .dropdown-menu a {
+      background-color: #000;
+      color: #fafafa;
+    }
+
+    .nav-item:hover .nav-link {
+      background-color: azure;
+      color: #000;
+      border-radius: 2px;
+    }
+
+    #animeda-home img {
+      width: 100%;
+      height: auto;
+      top: center;
+    }
+
+    #frent {
+      display: none;
+    }
+
+    #navbar {
+      background-color: rgb(0, 0, 0);
+      color: #fafafa;
+      height: 50px;
+      box-shadow: 0 4px 8px rgba(255, 255, 255, 0.39);
+    }
+
+    #navbarbutton {
+      background-color: rgb(201, 201, 201);
+    }
+
+    .dropdown-menu {
+      margin-left: 215px;
+      width: 20px;
+      background-color: #000;
+      border-radius: 0%;
+      opacity: 0.7;
+      border-color: #fafafa;
+    }
+.col-sm-2 {
+      flex: 0 0 16%;
+      /* 6 cards visible at once on large screens */
+      width: 16%;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      cursor: pointer;
+    }
+
+    .show-card-img-container {
+      aspect-ratio: 2 / 3;
+      overflow: hidden;
+      border-radius: 4px;
+    }
+
+    .col-sm-2 img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .col-sm-2:hover img {
+      transform: scale(1.05);
+    }
+
+    .show-card-title {
+      font-weight: 600;
+      font-size: .8rem;
+    }
+
+    .show-card-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+       @media (max-width: 768px) {
+       .show-card-title {
+      font-weight: 600;
+      font-size: .3rem;
+    }
+
+    .show-card-meta {
+      font-size: 0.3rem;
+      color: var(--text-muted);
+    }
+      .dropdown-menu {
+   margin-left: 15px;
+   width: 20px;
+   background-color: #000;
+   border-radius: 0%;
+   opacity: 0.7;
+   border-color: #fafafa;
+ }
+ .nav-item {
+      width: 100px;
+      margin-left: 20px;
+      text-align: left;
+    }
+    }
+
+
+
+ .logotext-line{
+  float: left;
+  font-weight: bold;
+  font-style: italic;
+  font-size: 30px;
+  cursor:pointer;
+  transition: transform 0.3s ease-in-out, text-shadow 0.3s ease-in-out;
+ }
+
+ .logotext-line:hover{
+  color: #f05a5a;
+  text-shadow: 
+    2px 2px 0 #b6b1b1,
+    4px 4px 10px rgba(255, 255, 255, 0.896);
+ }
+
+
+
+
+
+
+    
+ #about-manu ul {
+   list-style-type: none;
+   text-align: left;
+ }
+
+ #about-manu a {
+   color: rgb(89, 154, 163);
+ }
+
+ #about-manu li:hover {
+   text-decoration: double;
+   text-shadow: #335850;
+ }
+
+ #about-manu h3 {
+   text-align: center;
+   font-size: large;
+ }
+
+ #language-1 {
+   border: none;
+   background: none;
+   font-size: 12px;
+ }
+
+ #language-1:hover {
+   background-color: #303030;
+ }
+
+ #singlelanguage {
+   font-size: 12px;
+   background-color: #303030;
+ }
+
+ #more {
+   background-color: #335850;
+   border: none;
+   border-radius: 5px;
+ }
+
+  </style>
+</head>
+
+<body
+  style="background: linear-gradient(to bottom, #030303 0%,rgb(14, 13, 13) 50%,rgb(16, 17, 17) 70%,rgb(49, 65, 59) 95%, #335850 100%);">
+  <section>
+   <nav class="navbar navbar-expand-sm  fixed-top" id="navbar">
+      <div style="color: #ff0303;">
+      <h1 class="logotext-line">T</h1>
+      <h1 class="logotext-line">a</h1>
+      <h1 class="logotext-line">i</h1>
+      <h1 class="logotext-line">l</h1>
+      <h1 class="logotext-line">F</h1>
+      <h1 class="logotext-line">o</h1>
+      <h1 class="logotext-line">x</h1>
+    </div>
+      <button class="navbar-toggler" id="navbarbutton" type="button" data-toggle="collapse" data-target="#navbar-head">
+        <span class="navbar-toggler-iocn"></span>
+        <i class="fa fa-bars" style="color: beige;"></i></button>
+      <div class="collapse navbar-collapse" id="navbar-head" style="justify-content: center;">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="home.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="next.html">Popular</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="" data-toggle="dropdown">Cartegories</a>
+
+            <ul class="dropdown-menu">
+              <li><a href="action.html">Action </a></li>
+              <li><a href="fantasy.html">Fantasy </a></li>
+              <li><a href="drama.html">Drama </a></li>
+            </ul>
+
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="">Simulcast</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href=""><i class="fa fa-info-circle"></i> About</a>
+
+          </li>
+
+
+          <li> <input type="text" class="search" style="border-radius: 10px; margin-top: 5px;" placeholder="search....">
+          </li>
+
+          <li><i class="fa fa-user icon" style="margin: 10px;" data-toggle="dropdown"></i>
+              <ul class="dropdown-menu">
+                <li style="text-align: left; margin: 5px;"><a href="loginpage.html"
+                    style=" background-color: #000; color: #fafafa;">Login</a></li>
+                <li style="text-align: left; margin: 5px;"><a href="account.html"
+                    style=" background-color: #000; color: #fafafa;">Account</a></li>
+            
+          </li>
+        </ul>
+        </ul>
+      </div>
+    </nav>
+
+<br><br><br>
+
+    <div class="container"
+      style="position: relative; width: 100%; height: auto; display: flex;flex-direction: column; text-align: center;">
+      <br> <br>
+      <h2 style="color: rgb(127, 165, 199); font-style: fantasy; text-align: left;">Most Popular Anime</h2>
+      <br><br>
+      <h3 style="color: rgb(127, 165, 199); font-style: fantasy; text-align: left;">Popular</h3>
+      <br>
+
+
+
+      <div class="row">
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/1 fruits basket.jpg" alt="Solo Leveling">
+          </div>
+          <h3 class="show-card-title">Solo Leveling</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/10 dan da dan.jpg" alt="Mushoku Tensei: Jobless Reincarnation">
+          </div>
+          <h3 class="show-card-title">Mushoku Tensei: Jobless Reincarnation</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/1 fruits basket.jpg" alt="Solo Leveling">
+          </div>
+          <h3 class="show-card-title">Solo Leveling</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/10 dan da dan.jpg" alt="Mushoku Tensei: Jobless Reincarnation">
+          </div>
+          <h3 class="show-card-title">Mushoku Tensei: Jobless Reincarnation</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/1 fruits basket.jpg" alt="Solo Leveling">
+          </div>
+          <h3 class="show-card-title">Solo Leveling</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/10 dan da dan.jpg" alt="Mushoku Tensei: Jobless Reincarnation">
+          </div>
+          <h3 class="show-card-title">Mushoku Tensei: Jobless Reincarnation</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+      </div>
+
+
+      <div class="row">
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/1 fruits basket.jpg" alt="Solo Leveling">
+          </div>
+          <h3 class="show-card-title">Solo Leveling</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/10 dan da dan.jpg" alt="Mushoku Tensei: Jobless Reincarnation">
+          </div>
+          <h3 class="show-card-title">Mushoku Tensei: Jobless Reincarnation</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/1 fruits basket.jpg" alt="Solo Leveling">
+          </div>
+          <h3 class="show-card-title">Solo Leveling</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/10 dan da dan.jpg" alt="Mushoku Tensei: Jobless Reincarnation">
+          </div>
+          <h3 class="show-card-title">Mushoku Tensei: Jobless Reincarnation</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/1 fruits basket.jpg" alt="Solo Leveling">
+          </div>
+          <h3 class="show-card-title">Solo Leveling</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/10 dan da dan.jpg" alt="Mushoku Tensei: Jobless Reincarnation">
+          </div>
+          <h3 class="show-card-title">Mushoku Tensei: Jobless Reincarnation</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+      </div>
+
+
+      <div class="row">
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/1 fruits basket.jpg" alt="Solo Leveling">
+          </div>
+          <h3 class="show-card-title">Solo Leveling</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/10 dan da dan.jpg" alt="Mushoku Tensei: Jobless Reincarnation">
+          </div>
+          <h3 class="show-card-title">Mushoku Tensei: Jobless Reincarnation</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/1 fruits basket.jpg" alt="Solo Leveling">
+          </div>
+          <h3 class="show-card-title">Solo Leveling</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/10 dan da dan.jpg" alt="Mushoku Tensei: Jobless Reincarnation">
+          </div>
+          <h3 class="show-card-title">Mushoku Tensei: Jobless Reincarnation</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/1 fruits basket.jpg" alt="Solo Leveling">
+          </div>
+          <h3 class="show-card-title">Solo Leveling</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/10 dan da dan.jpg" alt="Mushoku Tensei: Jobless Reincarnation">
+          </div>
+          <h3 class="show-card-title">Mushoku Tensei: Jobless Reincarnation</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+      </div>
+
+
+      <div class="row">
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/1 fruits basket.jpg" alt="Solo Leveling">
+          </div>
+          <h3 class="show-card-title">Solo Leveling</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/10 dan da dan.jpg" alt="Mushoku Tensei: Jobless Reincarnation">
+          </div>
+          <h3 class="show-card-title">Mushoku Tensei: Jobless Reincarnation</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/1 fruits basket.jpg" alt="Solo Leveling">
+          </div>
+          <h3 class="show-card-title">Solo Leveling</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/10 dan da dan.jpg" alt="Mushoku Tensei: Jobless Reincarnation">
+          </div>
+          <h3 class="show-card-title">Mushoku Tensei: Jobless Reincarnation</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/1 fruits basket.jpg" alt="Solo Leveling">
+          </div>
+          <h3 class="show-card-title">Solo Leveling</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+        <a href="#" class="col-sm-2">
+          <div class="show-card-img-container">
+            <img src="Images/10 dan da dan.jpg" alt="Mushoku Tensei: Jobless Reincarnation">
+          </div>
+          <h3 class="show-card-title">Mushoku Tensei: Jobless Reincarnation</h3>
+          <p class="show-card-meta">Sub | Dub</p>
+        </a>
+      </div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-3">
+          <ul style="list-style-type: none;">
+            <h3 style="color: #fafafa;">Navigation</h3>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">Browse Popular</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">Browse Simulcasts</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">Release Calendar</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">News</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">Games</a> </li>
+          </ul>
+        </div>
+        <div class="col-sm-3">
+          <ul style="list-style-type: none;">
+            <h3 style="color: #fafafa;">Connect With Us</h3>
+            <li> <a href="" style="color: rgb(255, 208, 0);"><i class="fa fa-bell"></i> Start a Free Trial</a> </li>
+            <li id="flooter-row"><a href="" style="color: rgb(89, 154, 163);">About</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">Help Center</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">Terms of Use</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">Privacy Policy</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">Do Not Sell or Share My Personal
+                Information</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">Cookie Consent Tool</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">Press Inquiries</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">Advertising Inquiries</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">Get the Apps</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">Redeem Gift Card</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);">Jobs</a> </li>
+          </ul>
+        </div>
+
+        <div class="col-sm-3">
+          <ul style="list-style-type: none;">
+            <h3 style="color: #fafafa;">AnimeDa</h3>
+            <li id="flooter-row"><a href="" style="color: rgb(89, 154, 163);"><i class="fa fa-youtube-play"></i>
+                Youtube</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);"><i class="fa fa-facebook-square"></i>
+                Facebook</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);"><i class="fa fa-telegram"></i>
+                Telegram</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);"><i class="fa fa-instagram"></i>
+                Instagram</a> </li>
+            <li id="flooter-row"> <a href="" style="color: rgb(89, 154, 163);"><i class="fa fa-twitter"></i> Twitter</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-sm-3">
+          <ul style="list-style-type: none;">
+            <h3 style="color: #fafafa;">Account</h3>
+            <li id="flooter-row"><a href="" style="color: rgb(89, 154, 163);">Create Account</a></li>
+            <li id="flooter-row"> <a href="loginpage.html" style="color: rgb(89, 154, 163);">Log In</a> </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+     <hr style="width:80%;margin: left 20px;; background-color: #fafafa; ">
+              <footer style="text-align: center; color:  rgb(89, 154, 163); margin-left: 20%;">© AnimeDa, LLC
+                <select name="language" id="language-1" style=" float: right; margin-right: 180px;  color: #fafafa;">
+                  <option id="singlelanguage">ENGLISH</option>
+                  <option id="singlelanguage">HINDI</option>
+                  <option id="singlelanguage">TAMIL</option>
+                  <option id="singlelanguage">KANNADA</option>
+                  <option id="singlelanguage">MALAYALAM</option>
+                  <option id="singlelanguage">TELUGU</option>
+                </select>
+              </footer>
+
+
+              <hr style="width:80%;margin: left 20px;; background-color: #fafafa; ">
+
+              <div class="container" style="height: auto;">
+                <div class="row">
+                  <div class="col-sm-6">
+                    <p>Welcome to Crunchyroll, your ultimate destination for streaming the best in anime entertainment.
+                      Whether
+                      you’re a lifelong fan or just starting your anime journey, Crunchyroll offers an extensive library
+                      of
+                      top-tier anime series and movies. From action-packed adventures like Naruto and One Piece to
+                      fan-favorites
+                      such as Demon Slayer and Attack on Titan, we bring the world of anime right to your screen. With
+                      thousands
+                      of hours of content, you’ll find something for every mood and taste, whether you’re into
+                      heart-pounding
+                      action, touching romance, or gripping mysteries.</p>
+                    <button type="button" id="more" class="btn btn-primary" data-toggle="collapse" data-target="#about" >
+                      more</button>
+                    <div id="about" class="collapse">
+                      <p>At Crunchyroll, we take pride in being the go-to-platform for anime lovers around the world.
+                        You can
+                        dive into a wide variety of genres, including fantasy, slice of life, and sci-fi, ensuring
+                        there’s
+                        always something new to discover.</p>
+                    </div>
+                  </div>
+
+
+                  <div class="col-sm-6">
+                    <p>With simulcasts straight from Japan, you’ll never miss a moment of the latest and greatest anime
+                      releases. Our selection goes beyond just series—enjoy a handpicked selection of anime movies that
+                      showcase
+                      the best in animation and storytelling. Watch anytime, anywhere, with the Crunchyroll app
+                      available across
+                      all your devices.</p>
+                    <br><br><br>
+                    <button type="button" id="more1" class="btn btn-primary" data-toggle="collapse"
+                      data-target="#about1" style="background-color: #335850;">
+                      more</button>
+                    <div id="about1" class="collapse">
+                      <p>Beyond streaming, Crunchyroll is a hub for all things anime. Explore the Crunchyroll Store for
+                        exclusive anime merchandise, collectibles, and apparel. Stay updated with Crunchyroll News,
+                        delivering
+                        the latest on anime, manga, and pop culture. And for gamers, Crunchyroll Games brings your
+                        favorite
+                        anime worlds to live in exciting and interactive ways. Join the Crunchyroll community and
+                        immerse
+                        yourself in a world where anime is more than just a genre—it’s a lifestyle.</p>
+
+                    </div>
+                  </div>
+                </div>
+                <br>
+                <br>
+              </div>
+  </section>
+</body>
+
+</html>
